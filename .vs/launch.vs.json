@@ -1,0 +1,12 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "Esame.exe (build\\x64\\Release\\Esame.exe)",
+      "name": "Esame.exe (build\\x64\\Release\\Esame.exe)"
+    }
+  ]
+}

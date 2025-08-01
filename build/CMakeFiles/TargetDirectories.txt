@@ -1,0 +1,3 @@
+C:/Users/matti/Desktop/Allarme/build/CMakeFiles/Allarme.dir
+C:/Users/matti/Desktop/Allarme/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/matti/Desktop/Allarme/build/CMakeFiles/ZERO_CHECK.dir

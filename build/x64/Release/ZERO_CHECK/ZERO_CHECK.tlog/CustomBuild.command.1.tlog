@@ -1,0 +1,10 @@
+^C:\USERS\MATTI\DESKTOP\ALLARME\BUILD\CMAKEFILES\A1DBDE9BA6F7B2E93EF90E8751DF7C6C\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/matti/Desktop/Allarme -BC:/Users/matti/Desktop/Allarme/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/matti/Desktop/Allarme/build/Allarme.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
